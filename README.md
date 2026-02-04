@@ -1,0 +1,2 @@
+# vinyycv
+tugas cv
